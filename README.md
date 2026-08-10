@@ -19,5 +19,5 @@ It allows users to create, edit, delete, pin/unpin, and sort notes with a clean 
 # Live Preview 
 https://html-guy0.github.io/Notes/
 
-# Problem
+# Problems
 - The download feature doesn't work in the mobile app
