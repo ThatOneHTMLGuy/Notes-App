@@ -10,7 +10,7 @@
 }
 
 * { box-sizing: border-box; }
-html, body { height: 100%; margin: 0; font-family: Inter, system-ui, sans-serif; color: var(--text); background: linear-gradient(135deg, #0b0e14, #12171f, #0b0e14); }
+html, body { height: 100%; margin: 0; font-family: Inter, system-ui, sans-serif; color: var(--text); background: linear-gradient(135deg, #0b0e14, #12171f, #0b0e14); -webkit-tap-highlight-color: transparent;}
 
 .app { max-width: 1100px; margin: 0 auto; padding: 20px; }
 
